@@ -1,0 +1,23 @@
+# Terraform working directories
+**/.terraform/*
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Terraform plan output
+*.tfplan
+tfplan
+plan.out
+
+# Terraform crash logs
+crash.log
+crash.*.log
+
+# Terraform dependency lock files generated during local test/init runs
+.terraform.lock.hcl
+**/.terraform.lock.hcl
+
+# Local Terraform CLI config
+.terraformrc
+terraform.rc
